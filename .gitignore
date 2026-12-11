@@ -26,3 +26,5 @@ dist/
 Thumbs.db
 # Keep database credentials and application secrets private
 src/main/resources/application.properties
+
+start-backend.ps1
